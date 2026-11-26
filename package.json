@@ -2,6 +2,22 @@
   "name": "dokku",
   "version": "0.0.0",
   "private": true,
+  "description": "This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.",
+  "homepage": "https://github.com/a72736/dokku#readme",
+  "bugs": {
+    "url": "https://github.com/a72736/dokku/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/a72736/dokku.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "docusaurus.config.js",
+  "directories": {
+    "doc": "docs"
+  },
   "scripts": {
     "docusaurus": "docusaurus",
     "start": "docusaurus start",
@@ -27,6 +43,9 @@
     "@docusaurus/module-type-aliases": "3.10.2",
     "@docusaurus/types": "3.10.2"
   },
+  "engines": {
+    "node": ">=20.0"
+  },
   "browserslist": {
     "production": [
       ">0.5%",
@@ -38,8 +57,5 @@
       "last 3 firefox version",
       "last 5 safari version"
     ]
-  },
-  "engines": {
-    "node": ">=20.0"
   }
 }
